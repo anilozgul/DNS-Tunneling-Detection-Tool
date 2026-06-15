@@ -41,7 +41,7 @@ Proje mimarisi ve veri işleme hattı (pipeline) 5 ana bölümden oluşmaktadır
 ### 2.3 Sınıf Dengeleme (SMOTE)
 İlk veri birleştirmede veri setinin **%99'unun normal, %1'inin atak** verisi olduğu (16239 Normal / 95 Atak) tespit edilmiştir[cite: 1]. Bu dengesizlik modelin ezber yapmasına yol açacağı için **SMOTE (Synthetic Minority Over-sampling Technique)** kullanılmıştır[cite: 1]. SMOTE, azınlıkta olan atak verilerinden sentetik ve mantıksal yeni veriler üreterek sınıf dengesini (16239 / 16239) sağlamıştır[cite: 1].
 
-![SMOTE Dağılım Çıktısı](<img width="733" height="328" alt="Image" src="https://github.com/user-attachments/assets/11dcb0e9-f580-4df5-8959-af5bc98db651" />)[cite: 1]
+![SMOTE Dağılım Çıktısı](https://github.com/user-attachments/assets/11dcb0e9-f580-4df5-8959-af5bc98db651)
 
 ---
 
@@ -71,7 +71,7 @@ Extra Trees algoritması, siber güvenlikte en kritik metrik olan **Recall (Yaka
 2. **rr_name_length:** Domain uzunluğu[cite: 1].
 3. **ttl_variance:** DNS TTL (Time-to-Live) değerindeki düzensizlik düzeyi[cite: 1].
 
-![Feature Importance](<img width="733" height="328" alt="Image" src="https://github.com/user-attachments/assets/11dcb0e9-f580-4df5-8959-af5bc98db651" />)[cite: 1]
+![Feature Importance](https://github.com/user-attachments/assets/11dcb0e9-f580-4df5-8959-af5bc98db651)
 
 ---
 
