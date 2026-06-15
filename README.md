@@ -17,7 +17,7 @@ Ağ altyapısının temel taşı olan **Domain Name System (DNS)**, internet tra
 
 Klasik sistemlerin yetersiz kaldığı bu noktada, büyük veri kümeleri içindeki anormal davranışları tespit edebilen **Makine Öğrenmesi (Machine Learning)** yöntemleri devreye girmektedir[cite: 1]. Bu çalışmanın amacı, DNS trafiği üzerinden anomali tespiti gerçekleştirmek ve makine öğrenmesi modellerinin etkinliğini kanıtlamaktır[cite: 1].
 
-![Global Cyber Threat Map](<img width="1610" height="912" alt="Image" src="https://github.com/user-attachments/assets/afcd87b6-f13b-4499-8fff-d83a5d9b8460" />)[cite: 1]
+![Global Cyber Threat Map](https://github.com/user-attachments/assets/afcd87b6-f13b-4499-8fff-d83a5d9b8460)
 
 ---
 
